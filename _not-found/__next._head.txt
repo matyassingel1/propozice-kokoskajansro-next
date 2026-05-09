@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[85327,["/propozice-kokoskajansro-next/_next/static/chunks/0wz5e8oowt1jl.js","/propozice-kokoskajansro-next/_next/static/chunks/03g9-hby4n-jx.js"],"ViewportBoundary"]
+3:I[85327,["/propozice-kokoskajansro-next/_next/static/chunks/0wz5e8oowt1jl.js","/propozice-kokoskajansro-next/_next/static/chunks/03g9-hby4n-jx.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kokoška Jan s.r.o. — Inženýrské sítě a vodohospodářské stavby"}],["$","meta","1",{"name":"description","content":"Výstavba inženýrských sítí a vodohospodářských staveb. Více než 20 let praxe, 17 zaměstnanců, technika CAT a Tatra. Servis nákladních i osobních vozidel, pneuservis. Libochovice."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"vKgRZeXeLGBeUACH9ULUP"}
